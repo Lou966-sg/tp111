@@ -1,0 +1,16 @@
+
+#f{
+    background-image: linear-gradient(to bottom right, rgb(65, 63, 63), rgb(209, 209, 203));
+
+}
+tr{
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: aliceblue;
+}
+header{
+    border: 2px solid rgb(71, 71, 71);
+    background-image: linear-gradient(to bottom right, rgb(65, 63, 63), rgb(209, 209, 203));
+
+    color: rgb(0, 0, 0);
+}
